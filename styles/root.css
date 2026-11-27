@@ -14,7 +14,7 @@
 
     /* Farbpalette 2: */
 
-    --ochre: #DBAD6A;
+    --ochre: #dbad6a;
     --blue-petrol: #628395;
     --taupe: #96897B;
     --terracotta: #CF995F;
@@ -43,7 +43,11 @@
     --ochre-dark2: #B57E2C;
     --ochre-dark3: #946724;
     --ochre-dark4: #73501C;
-    --dark: #545775;
+    --dark1: hsl(235, 16%, 39%);
+    --dark2: hsl(235, 16%, 29%);
+    --dark3: hsl(235, 16%, 19%);
+    --dark4: hsl(235, 16%, 9%);
+    --dark5: hsl(235, 16%, 1%);
     --white: #FFFFFF;
 
     
@@ -54,5 +58,5 @@
     
 
     --transition: all 175ms ease-in-out;
-    --page-transition-duration: 200ms;
+    --page-transition-duration: 175ms;
 }
