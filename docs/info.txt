@@ -5,7 +5,7 @@ https://coolors.co/dbcfb0-bfc8ad-dae7da-718f94-545775
 https://coolors.co/628395-96897b-dbad6a-cf995f-d0ce7c
 
 
-Icon
+Favicon:
 #DBAD6A
 #628395
 Font:Italianno
@@ -15,4 +15,40 @@ Image by <a href="https://pixabay.com/users/deeznutz1-3086161/?utm_source=link-a
 https://pixabay.com/vectors/ai-generated-leaves-clover-8137871/
 
 
+Fonts:
+
+https://gwfh.mranftl.com/fonts/pt-sans-caption?subsets=latin
+
+
+function sendMail(event){�
+    event.preventDefault();
+    const data = new FormData(event.target);
+
+    fetch("https://formspree.io/f/mbjveadd", {
+        method: "POST",
+        body: new FormData(event.target),
+        headers: {
+            'Accept': 'application/json'
+        }
+    }).then(() => {
+        window.location.href = "./send_mail.html";
+    }).catch((error) => {
+        console.log(error);
+    });
+}
+
+HTML:
+
+<form onsubmit="sendMail(event)">
+
+https://formspree.io/forms/mbjveadd/submissions
+
+https://fontawesome.com/icons/circle-xmark?f=classic&s=regular&sz=xl&pc=%23ffffff
+
+https://fontawesome.com/icons/chevron-up?f=classic&s=solid&sz=2xl&pc=%23ef4343
+https://fontawesome.com/icons/chevron-down?f=classic&s=solid&sz=2xl&pc=%23ef4343
+
+
+https://fontawesome.com/icons/classic/solid/chevron-up?sz=2xl&pc=%23dbad6aff&sc=%23dbad6a66
+https://fontawesome.com/icons/classic/solid/chevron-up?pc=%23dbad6aff&sc=%23dbad6a66
 

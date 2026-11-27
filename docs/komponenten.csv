@@ -1,0 +1,202 @@
+﻿komponente_id;name;preis;kategorie;temperatur;ausrichtung
+1;Wiener Schnitzel vom Kalb;18,90;hauptspeise;warm;fleisch
+2;Knuspriges Backhendl in Joghurt-Zitronen-Marinade;17,90;hauptspeise;warm;fleisch
+3;Kalbs-Cordon-bleu mit Beinschinken, Emmentaler und Trüffelcreme;18,90;hauptspeise;warm;fleisch
+4;Dukaten-Schnitzerl vom Schweinsfilet mit Preiselbeeren;18,90;hauptspeise;warm;fleisch
+5;Kalbsbutterschnitzel mit feiner Bratensauce;18,90;hauptspeise;warm;fleisch
+6;Rosa gebratener Altwiener Zwiebelrostbraten mit knusprigen Röstzwiebeln;21,90;hauptspeise;warm;fleisch
+7;Geröstete Kalbsleber mit geschmorten Zwiebeln und kräftigem Majoransaft;15,90;hauptspeise;warm;fleisch
+8;Kalbskotelett vom Grill mit Kräuterbutter;22,90;hauptspeise;warm;fleisch
+9;Gebackener Emmentaler in Kürbiskernpanade;14,90;hauptspeise;warm;vegetarisch
+10;Gebackenes Sellerieschnitzel mit Zitronen-Kräuter-Panier;13,90;hauptspeise;warm;vegetarisch
+11;Geschmorte Rindsbackerln mit Zweigeltjus und glasierten Perlzwiebeln;21,90;hauptspeise;warm;fleisch
+12;Kalbsrahmgulasch in Paprika-Rahmsauce;18,90;hauptspeise;warm;fleisch
+13;Schweinsfiletmedaillons mit Chardonnay-Rahmsauce;19,90;hauptspeise;warm;fleisch
+14;Rosa gebratenes Rumpsteak mit grüner Pfefferrahmsauce;23,90;hauptspeise;warm;fleisch
+15;Rosa gebratenes Lammkarree mit Kräuterkruste und Rosmarinjus;28,90;hauptspeise;warm;fleisch
+16;Iberico-Kotelett mit Kräuter-Chimichurri;21,90;hauptspeise;warm;fleisch
+17;Rinderfiletmedaillons mit Zweigelt-Schalotten-Jus;27,90;hauptspeise;warm;fleisch
+18;Grill-Stubenküken mit Zitronen-Thymian-Aroma;17,90;hauptspeise;warm;fleisch
+19;Gefüllte Hühnerbrust mit Spinat und Salbeirahm;17,90;hauptspeise;warm;fleisch
+20;Putenroulade mit Kräuterjus;18,90;hauptspeise;warm;fleisch
+21;Gebratener Angler mit Kräuterbutter;19,90;hauptspeise;warm;fisch
+22;Gebackenes Zanderfilet mit Sauce Tartare;18,90;hauptspeise;warm;fisch
+23;Gebratene Lachsforelle mit Kräutern;20,90;hauptspeise;warm;fisch
+24;Zanderfilet mit Chardonnay-Dill-Butter;20,90;hauptspeise;warm;fisch
+25;Forelle nach Müllerin-Art mit Zitronenbutter;18,90;hauptspeise;warm;fisch
+26;Saiblingsfilet mit Kräuterbutter;21,90;hauptspeise;warm;fisch
+27;Gebackener Waller mit Salzzitrone;18,90;hauptspeise;warm;fisch
+28;Gegrillte Garnelen und Oktopus mit Knoblauch;23,90;hauptspeise;warm;fisch
+29;Rotbarschfilet mit Haselnusskruste;18,90;hauptspeise;warm;fisch
+30;Lachsfilet mit Chardonnay-Schaum;22,90;hauptspeise;warm;fisch
+31;Eierschwammerlgulasch mit Rahm;16,90;hauptspeise;warm;vegetarisch
+32;Kürbisrisotto mit Parmesan und Rucola;16,90;hauptspeise;warm;vegetarisch
+33;Geschmorter Sellerie mit Gewürzapfel und Schalottencreme;14,90;hauptspeise;warm;vegan
+34;Parmesan-Spätzle mit brauner Butter;15,90;hauptspeise;warm;vegetarisch
+35;Gebackene Zucchini mit Zitronen-Kräuter-Panade;13,90;hauptspeise;warm;vegetarisch
+36;Gegrillter Halloumi mit Kräuterkruste;15,90;hauptspeise;warm;vegetarisch
+37;Falafel mit Joghurt-Minz-Sauce;13,90;hauptspeise;warm;vegetarisch
+38;Gebratener Karfiol mit Haselnusskruste;14,90;hauptspeise;warm;vegetarisch
+39;Schweinsbraten;15,90;hauptspeise;warm;fleisch
+40;Geselchtes;15,90;hauptspeise;warm;fleisch
+41;Steirischer Bauernschmaus;17,90;hauptspeise;warm;fleisch
+42;Spanferkelbraten;18,90;hauptspeise;warm;fleisch
+43;Schweinsstelze;16,90;hauptspeise;warm;fleisch
+44;Selchschopf mit Kräuterjus;17,90;hauptspeise;warm;fleisch
+45;Kalbsbraten mit Kräuterjus;18,90;hauptspeise;warm;fleisch
+46;Gefüllte Kalbsbrust;18,90;hauptspeise;warm;fleisch
+47;Rindsroulade;20,90;hauptspeise;warm;fleisch
+48;Sauerbraten mit Zweigeltjus;19,90;hauptspeise;warm;fleisch
+49;Hirschbraten mit kräftigem Natursaft;24,90;hauptspeise;warm;fleisch
+50;Rehbraten mit Wacholderjus;26,90;hauptspeise;warm;fleisch
+51;Wildschweinbraten mit Rotweinjus;22,90;hauptspeise;warm;fleisch
+52;Ente mit Orangenjus;22,90;hauptspeise;warm;fleisch
+53;Knuspriges Gansl mit Maronijus;23,90;hauptspeise;warm;fleisch
+54;Schweinsfilet mit Kräuterkruste;18,90;hauptspeise;warm;fleisch
+55;Entrecôte mit Café-de-Paris-Butter;25,90;hauptspeise;warm;fleisch
+56;Geschmorte Lammstelze mit Rosmarin-Thymian-Jus;21,90;hauptspeise;warm;fleisch
+57;Geschmorte Kalbswange mit Rotweinjus;20,90;hauptspeise;warm;fleisch
+58;Iberico-Schweinebauch mit Apfeljus;20,90;hauptspeise;warm;fleisch
+59;Schweinsrücken mit Dijon-Kräuterkruste;18,90;hauptspeise;warm;fleisch
+60;Gefüllte Kalbsroulade mit Kräuterjus;20,90;hauptspeise;warm;fleisch
+61;Zanderfilet mit Chardonnay-Dillschaum;21,90;hauptspeise;warm;fisch
+62;Kabeljau mit Zitronen-Beurre-blanc;20,90;hauptspeise;warm;fisch
+63;Doradenfilet mit Zitronenöl und Kräutern;20,90;hauptspeise;warm;fisch
+64;Heilbuttfilet mit feiner Safransauce;24,90;hauptspeise;warm;fisch
+65;Eierschwammerlragout mit Kräuterrahm;16,90;hauptspeise;warm;vegetarisch
+66;Gemüse-Laibchen mit Kräuterrahm;14,90;hauptspeise;warm;vegetarisch
+67;Gefüllte Paprika mit Reis, Linsen und Paradeisersauce;16,90;hauptspeise;warm;vegan
+68;Gebratener Kräuterseitling;14,90;hauptspeise;warm;vegan
+69;Auberginen-Involtini mit Ricotta und Paradeisersauce;16,90;hauptspeise;warm;vegetarisch
+70;Beef Tatar vom österreichischen Rind mit Kapernmayonnaise, Wachtelei und geröstetem Bauernbrot;16,90;vorspeise;kalt;fleisch
+71;Sulz vom Tafelspitz mit roten Zwiebeln, Kernöl und Radieschen;10,90;vorspeise;kalt;fleisch
+72;Matjesfilet mit Apfelrahm und roten Zwiebeln;12,90;vorspeise;kalt;fisch
+73;Vitello tonnato mit Kapern, Rucola und Zitronen-Kräuteröl;15,90;vorspeise;kalt;fleisch
+74;Roastbeef mit Krencreme, Essiggurkerln und Vogerlsalat;17,90;vorspeise;kalt;fleisch
+75;Gänseleberparfait mit Quitten-Chutney und Brioche;18,90;vorspeise;kalt;fleisch
+76;Knusprige Kalbschnitzel-Bissen mit Petersilien-Zitronen-Dip;11,90;vorspeise;warm;fleisch
+77;Grammelknödel auf Fasslkraut mit knusprigen Grammeln;10,90;vorspeise;warm;fleisch
+78;Saiblingstatar mit grünem Spargel und Dillrahm;16,90;vorspeise;kalt;fisch
+79;Mild marinierter Waller mit Buttermilch, grünem Pfeffer und Grapefruit;14,90;vorspeise;kalt;fisch
+80;Geräucherter Saibling mit grünem Apfel, Gurke und Dillcreme;15,90;vorspeise;kalt;fisch
+81;Avocado mit Oktopus-Shrimpssalat;16,90;vorspeise;kalt;fisch
+82;Lauwarmer Artischockensalat mit gegrillten Garnelen;17,90;vorspeise;warm;fisch
+83;Gegrillter Oktopus mit Erdäpfel-Kräuter-Vinaigrette;18,90;vorspeise;warm;fisch
+84;Sardinen mit mariniertem Fenchel, Chili und geröstetem Sauerteigbrot;13,90;vorspeise;kalt;fisch
+85;Käferbohnensalat mit Vogerlsalat, steirischem Kernöl und Schafkäse;12,90;vorspeise;kalt;vegetarisch
+86;Sautierte Eierschwammerln auf Blattsalat mit Kräuter-Dip;13,90;vorspeise;warm;vegetarisch
+87;Geschmorter Kürbis mit Kürbiskernpesto und Vogerlsalat;13,90;vorspeise;warm;vegetarisch
+88;Geflämmte Wassermelone mit Feta, Kapernblättern und Chili-Honig;12,90;vorspeise;kalt;vegetarisch
+89;Marinierter Brokkoli mit Feta, Limette, geröstetem Sesam und Mandeln;13,90;vorspeise;kalt;vegetarisch
+90;Fisolen mit Labneh, eingelegtem Gemüse und Focaccia;13,90;vorspeise;kalt;vegetarisch
+91;Rote-Rüben-Carpaccio mit Apfel-Sellerie-Salat, Kren und gerösteten Haselnüssen;12,90;vorspeise;kalt;vegan
+92;Zucchini-Röllchen mit Schafkäse, Zitrone und Kräutern;12,90;vorspeise;kalt;vegetarisch
+93;Kärntner Kasnudeln mit brauner Butter und Schnittlauch;14,90;vorspeise;warm;vegetarisch
+94;Gebackene Blunzenradln mit Erdäpfel-Vogerlsalat;12,90;vorspeise;warm;fleisch
+95;Gratinierter Artischockenboden mit Zitronen-Kräuterbröseln;13,90;vorspeise;warm;vegetarisch
+96;Topfen-Kürbis-Krapferl mit Trauben-Chutney;12,90;vorspeise;warm;vegetarisch
+97;Karfiol in drei Zubereitungen mit Butterbröseln, Kapern und gebackenem Ei;13,90;vorspeise;warm;vegetarisch
+98;Rinderfiletcarpaccio mit marinierten Kräuterseitlingen, Rucola und gehobeltem Parmesan;19,90;vorspeise;kalt;fleisch
+99;Grüner Spargel mit pochiertem Ei, Dill-Hollandaise und gerösteten Haselnussbröseln;14,90;vorspeise;warm;vegetarisch
+100;Klare Rindsuppe mit Frittaten;6,90;suppe;warm;fleisch
+101;Klare Rindsuppe mit Leberknödel;7,50;suppe;warm;fleisch
+102;Klare Rindsuppe mit Grießnockerln;7,50;suppe;warm;fleisch
+103;Klare Rindsuppe mit hausgemachten Nudeln;7,30;suppe;warm;fleisch
+104;Fleischstrudelsuppe;7,90;suppe;warm;fleisch
+105;Klare Rindsuppe mit Milzschnitten;7,90;suppe;warm;fleisch
+106;Klare Rindsuppe mit Markknödeln;8,50;suppe;warm;fleisch
+107;Alt-Wiener Suppentopf mit Rindfleisch, Wurzelgemüse und Nudeln;10,90;suppe;warm;fleisch
+108;Klare Hühnersuppe mit Hühnerfleisch, Wurzelgemüse und feinen Nudeln;8,90;suppe;warm;fleisch
+109;Klare Gemüsebouillon mit Kräuter-Grießnockerln;7,50;suppe;warm;vegetarisch
+110;Kürbiscremesuppe mit Topfennockerln;8,90;suppe;warm;vegetarisch
+111;Erdäpfel-Steinpilz-Suppe mit Pilztascherln und Rettich;9,90;suppe;warm;vegetarisch
+112;Karfiolcremesuppe mit Curry-Karfiol, Erbsen und schwarzem Knoblauch;8,90;suppe;warm;vegetarisch
+113;Petersiliensuppe mit Maroni und Chili;8,90;suppe;warm;vegan
+114;Gekühlte Gurkensuppe mit Dill;8,50;suppe;kalt;vegetarisch
+115;Gurkenrahm-Kaltschale mit Garnelen;11,90;suppe;kalt;fisch
+116;Bärlauchsuppe mit knusprigen Brotcroûtons;8,50;suppe;warm;vegetarisch
+117;Spargelcremesuppe mit Kerbelöl;9,50;suppe;warm;vegetarisch
+118;Paradeisercremesuppe mit Parmesan-Croûtons;8,50;suppe;warm;vegetarisch
+119;Erdäpfelsuppe mit Steinpilzen und Majoran;8,90;suppe;warm;vegetarisch
+120;Bouillabaisse von heimischen Fischen mit Erdäpfeln und Rouille;14,90;suppe;warm;fisch
+121;Hummerschaumsuppe mit Kräuteröl;14,90;suppe;warm;fisch
+122;Kaisergranat-Bisque mit Fenchelmaultasche;15,90;suppe;warm;fisch
+123;Gelbes Gazpacho mit Mais, Chipotle und Koriander;8,90;suppe;kalt;vegan
+124;Paradeiser-Gazpacho mit Basilikumöl und Gurke;8,50;suppe;kalt;vegan
+125;Rote-Rüben-Cremesuppe mit Apfel und Kren;8,90;suppe;warm;vegetarisch
+126;Erbsencremesuppe mit Minzöl und knusprigem Schinken;8,90;suppe;warm;fleisch
+127;Karotten-Orangen-Ingwer-Suppe mit gerösteten Kürbiskernen;8,50;suppe;warm;vegan
+128;Pastinakencremesuppe mit Apfelmost und Kren;8,90;suppe;warm;vegetarisch
+129;Erdäpfel-Edelpilz-Suppe mit Liebstöckel und gebratenen Steinpilzen;9,90;suppe;warm;vegetarisch
+130;Kaiserschmarrn mit Rum-Zwetschken;11,90;nachspeise;warm;vegetarisch
+131;Powidltascherl mit Butterbröseln und Staubzucker;9,90;nachspeise;warm;vegetarisch
+132;Warmer Schokokuchen mit Schokosauce und Himbeersorbet;10,90;nachspeise;warm;vegetarisch
+133;Mini-Wiener Cremeschnitte mit hausgemachter Vanillecreme;8,90;nachspeise;kalt;vegetarisch
+134;Hausgemachtes Marillenparfait mit Mandelkrokant;9,90;nachspeise;kalt;vegetarisch
+135;Kalte Birne mit Maronireis und Schokoladesauce;8,90;nachspeise;kalt;vegetarisch
+136;Mousse au chocolat aus dunkler und heller Schokolade;9,90;nachspeise;kalt;vegetarisch
+137;Palatschinken mit dunkler österreichischer Schokolade;9,90;nachspeise;warm;vegetarisch
+138;Omelette soufflée à la Maria Louise;10,90;nachspeise;warm;vegetarisch
+139;Powidlpalatschinke mit Mohn und Zucker;8,90;nachspeise;warm;vegetarisch
+140;Sorbets;7,90;nachspeise;kalt;vegan
+141;Gerührter Eiskaffee mit weißem und dunklem Mocca-Eis und Sesam-Hippe;9,90;nachspeise;kalt;vegetarisch
+142;Sgroppino Veneziano mit Zitronensorbet, Wodka und Prosecco;9,90;nachspeise;kalt;vegan
+143;Beeren-Pavlova mit Verjus, Vanille und Brombeere;10,90;nachspeise;kalt;vegetarisch
+144;Schokolade-Birnen-Tarte mit Roter Williams, Walnuss und Salzkaramell;10,90;nachspeise;kalt;vegetarisch
+145;Meringue mit Ribisel, Kalamansi und Mürbteig;9,90;nachspeise;kalt;vegetarisch
+146;Heidelbeerdatscherl mit Sauerrahmeis und Thymianzucker;9,90;nachspeise;warm;vegetarisch
+147;Schokoladendessert mit Himbeere, Zitrus und Krokant;10,90;nachspeise;kalt;vegetarisch
+148;Eisvariation aus drei Sorten;8,90;nachspeise;kalt;vegetarisch
+149;Affogato mit Vanilleeis und Espresso;7,90;nachspeise;kalt;vegetarisch
+150;Apfelstrudel mit Schlagobers;9,90;nachspeise;warm;vegetarisch
+151;Flüssiger Schokokuchen;9,90;nachspeise;warm;vegetarisch
+152;Marillenpalatschinken;9,90;nachspeise;warm;vegetarisch
+153;Mohnparfait mit Beerenröster;9,90;nachspeise;kalt;vegetarisch
+154;Marillenknödel mit Butterbröseln;9,90;nachspeise;warm;vegetarisch
+155;Zwetschkenknödel;9,90;nachspeise;warm;vegetarisch
+156;Tarte Tatin mit Tonkabohne;10,90;nachspeise;warm;vegetarisch
+157;Palatschinken;8,90;nachspeise;warm;vegetarisch
+158;Mohnnudeln mit Apfelmus;9,90;nachspeise;warm;vegetarisch
+159;Vanilleeis mit Beerenragout;8,50;nachspeise;kalt;vegetarisch
+160;Petersilerdäpfel;4,50;beilage;warm;vegetarisch
+161;Vogerlsalat mit Kernöl;4,90;beilage;kalt;vegan
+162;Erdäpfel-Gurkensalat;4,20;beilage;kalt;vegan
+163;Pommes frites;4,90;beilage;warm;vegan
+164;Erdäpfel-Vogerlsalat;4,90;beilage;kalt;vegan
+165;Cremiges Erdäpfelpüree;4,50;beilage;warm;vegetarisch
+166;Braterdäpfel;4,50;beilage;warm;vegan
+167;Risibisi;4,50;beilage;warm;vegetarisch
+168;Glasiertes Wurzelgemüse;4,90;beilage;warm;vegetarisch
+169;Rosmarinerdäpfel;4,50;beilage;warm;vegan
+170;Buttergemüse;4,90;beilage;warm;vegetarisch
+171;Butternockerln;4,90;beilage;warm;vegetarisch
+172;Saisonales Gemüse;4,90;beilage;warm;vegan
+173;Erdäpfelkroketten;4,90;beilage;warm;vegetarisch
+174;Erdäpfelgratin;5,50;beilage;warm;vegetarisch
+175;Gegrilltes Gemüse;5,20;beilage;warm;vegan
+176;Kräutererdäpfel;4,50;beilage;warm;vegan
+177;Erdäpfelpüree;4,50;beilage;warm;vegetarisch
+178;Blattspinat;4,50;beilage;warm;vegetarisch
+179;Gurkensalat;4,20;beilage;kalt;vegan
+180;Knoblaucherdäpfel;4,50;beilage;warm;vegan
+181;Semmelknödel;4,50;beilage;warm;vegetarisch
+182;Blattsalat;4,20;beilage;kalt;vegan
+183;Couscous;4,50;beilage;warm;vegan
+184;Serviettenknödel;4,90;beilage;warm;vegetarisch
+185;Warmer Krautsalat;4,20;beilage;warm;vegan
+186;Erdäpfelknödel;4,90;beilage;warm;vegetarisch
+187;Sauerkraut;4,20;beilage;warm;vegan
+188;Speckkrautsalat;4,90;beilage;warm;fleisch
+189;Erdäpfelsalat;4,20;beilage;kalt;vegan
+190;Rotkraut;4,50;beilage;warm;vegan
+191;Apfelkroketten;4,90;beilage;warm;vegetarisch
+192;Preiselbeer-Rotkraut;4,90;beilage;warm;vegan
+193;Apfel-Rotkraut;4,90;beilage;warm;vegan
+194;Speckbohnen;5,50;beilage;warm;fleisch
+195;Saisonales Wurzelgemüse;4,90;beilage;warm;vegan
+196;Geschmorte Äpfel;3,90;beilage;warm;vegan
+197;Buttererdäpfel;4,50;beilage;warm;vegetarisch
+198;Kräuterreis;4,20;beilage;warm;vegan
+199;Grüne Bohnen;4,50;beilage;warm;vegan
+200;Cremige Polenta;4,50;beilage;warm;vegetarisch
+201;Knoblauchbrot;4,20;beilage;warm;vegetarisch

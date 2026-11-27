@@ -1,0 +1,57 @@
+@media (min-width: 1200px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.75rem; }
+    h4 { font-size: 1.5rem; }
+}
+
+
+
+/* Responsive Design für kleine Bildschirme */
+
+@media screen and (max-width: 768px) {
+    .responsive-content {
+        width: 86vw;
+    }
+
+    
+
+    /* Formular-Buttons/Buttons werden auf kleinen Bildschirmen kleiner dargestellt */
+
+    .form-buttons { 
+        padding: 24px;
+    }
+
+    .button {
+        padding: 6px 12px;
+        font-weight: 600;
+        font-size: 16px;
+    }
+}
+
+/* Responsive Design für sehr kleine Bildschirme */
+
+@media screen and (max-width: 576px) {
+    
+    .form-row { /* Label und Input werden auf kleinen Bildschirmen untereinander dargestellt */
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch;
+    }
+    
+   
+
+    .form-buttons { /* Die Formular-Buttons werden auf sehr kleinen Bildschirmen untereinander dargestellt */
+        flex-direction: column;
+        gap: var(--gap-16);
+        align-items: center;
+    }
+
+    
+    
+}
+
+@media screen and (max-width: 400px) {
+
+    
+}

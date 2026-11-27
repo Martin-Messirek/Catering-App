@@ -1,0 +1,147 @@
+
+/* Loading Screen */
+
+/* .loading-screen {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  z-index: 8;
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.background-color {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  z-index: 8;
+  background-color: #11111199;
+  backdrop-filter: blur(4px);
+}
+
+.loading-screen-container {
+  padding-top: 8vh;
+  text-align: center;
+}
+
+.loading-screen-h1 {
+  color: #fff;
+  font-size: 48px;
+  padding-top: 10vh;
+}
+
+.loading-screen-img {
+  width: 300px;
+  height: 300px;
+  animation: spinner 1.6s linear infinite;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading {
+  width: 6rem;
+  height: 6rem;
+  border: 5px solid var(--grey-400);
+  border-radius: 50%;
+  border-top-color: var(--primary-500);
+  margin: 0 auto;
+}
+
+
+.x-mark-big-card-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px 16px 0 0;
+  cursor: pointer;
+}
+
+.x-mark-big-card {
+  transition: var(--transition-1);
+}
+
+.x-mark-big-card:hover {
+  transform: scale(1.2);
+}
+
+.x-mark-big-card:active {
+  transform: scale(1.3);
+} */
+
+/* Style Legal */
+
+/* .legal {
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 80px 0 140px;
+  background-image: radial-gradient(ellipse at 700px bottom, #000, blue, #000);
+  min-height: calc(100vh);
+}
+
+.legal-link {
+  color: var(--primary-500);
+}
+
+
+.chevron-up {
+  display: none;
+  position: fixed;
+  bottom: 112px;
+  right: 5vw;
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 8px 8px 6px 3px #00000044;
+  cursor: pointer;
+  z-index: 2;
+  transition: var(--transition-1);
+}
+
+.chevron-up:hover {
+  transform: scale(1.06);
+}
+
+.chevron-up:active {
+  transform: scale(1.1);
+}
+
+.chevron-down {
+  display: flex;
+  position: fixed;
+  bottom: 46px;
+  right: 5vw;
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 8px 8px 6px 3px #00000044;
+  cursor: pointer;
+  z-index: 2;
+  transition: var(--transition-1);
+}
+
+.chevron-down:hover {
+  transform: scale(1.06);
+  box-shadow: 8px 10px 8px 3px #00000044;
+}
+
+.chevron-down:active {
+  transform: scale(1.1);
+  box-shadow: 8px 12px 12px 3px #00000044;
+} */

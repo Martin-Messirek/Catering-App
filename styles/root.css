@@ -51,11 +51,36 @@
     --white: #FFFFFF;
 
     
+    /* --grey-1: hsl(220, 9%, 98%);
+    --grey-2: hsl(220, 9%, 94%);
+    --grey-3: hsl(220, 9%, 89%);
+    --grey-4: hsl(220, 9%, 85%);
+    --grey-5: hsl(220, 9%, 79%);
+    --grey-6: hsl(220, 9%, 70%);
+    --grey-7: hsl(220, 9%, 60%);
+    --grey-8: hsl(220, 9%, 48%);
+    --grey-9: hsl(220, 9%, 35%);
+    --grey-10: hsl(220, 9%, 25%);
+    --grey-11: hsl(220, 9%, 16%);
+    --grey-12: hsl(220, 9%, 8%);
+    --grey-13: hsl(220, 9%, 1%); */
 
-    
+    /* Weitere Variable, die im Projekt verwendet werden */
+  
+    --border-radius: 12px;
+    --max-width: 1200px;
+    --max-md-width: 560px;
+    --label-width: 128px;
+    --gap-16: 16px;
+    --gap-24: 24px;
 
-   
-    
+    /* Box Shadows in 4 Ausführungen*/
+    /* https://tailwindcss.com/docs/box-shadow */
+
+    --shadow-1: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-3: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-4: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 
     --transition: all 175ms ease-in-out;
     --page-transition-duration: 175ms;

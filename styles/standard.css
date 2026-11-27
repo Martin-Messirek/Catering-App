@@ -15,6 +15,7 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    font-family: 'PT Sans Caption', sans-serif;
     color: var(--dark1);
 }
 
@@ -31,19 +32,70 @@ a:active {
     color: var(--dark4);
 }
 
-
-
-
 li {
     list-style: none;
 }
 
-.content-width {
+h1, h2, h3, h4, h5, h6, p, legend {
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-size: calc(1.375rem + 1.5vw);
+}
+
+h2 {
+    font-size: calc(1.325rem + .9vw);
+}
+
+h3 {
+    font-size: calc(1.3rem + .6vw);
+}
+
+h4 {
+    font-size: calc(1.275rem + .3vw);
+}
+
+h5 {
+    font-size: 1.25rem;
+}
+
+h6 {
+    font-size: 1rem;
+}
+
+form {
+    line-height: 1.5 rem;
+}
+
+input, select, textarea, button {
+    font-size: inherit;
+    line-height: inherit;
+    font-family: inherit;
+}
+
+
+
+
+
+.content-width, .responsive-content {
     max-width: 900px;
     margin-inline: auto;
     /* Inhalt horizontal zentrieren */
     padding-inline: 1rem;
 }
+
+.centered-container {
+    display: flex;
+    justify-content: center;
+}
+
+
+.responsive-md-content {
+    width: 80vw;
+    max-width: var(--max-md-width);
+}
+
 
 .app-content-height {
     min-height: 100vh;
@@ -59,35 +111,42 @@ li {
 /* Seiteneffekte */
 
 /* Neue Seite sanft einblenden */
+
+/* @view-transition {
+  navigation: auto;
+} */
+
+/* 
+
 body {
     animation: fade-in var(--page-transition-duration) ease-out;
     transition: opacity var(--page-transition-duration) ease-out;
-}
+} */
 
 /* Alte Seite beim Navigieren ausblenden */
-body.page-leaving {
+/* body.page-leaving {
     animation: none;
-    opacity: 0.6;
+    opacity: 0.8;
 }
 
 @keyframes fade-in {
     from {
-        opacity: 0;
+        opacity: 0.7;
     }
 
     to {
         opacity: 1;
     }
-}
+} */
 
 /* Barrierefreiheit */
-@media (prefers-reduced-motion: reduce) {
+/* @media (prefers-reduced-motion: reduce) {
     body {
         animation: none;
         transition: none;
     }
 }
-
+ */
 
 /*.dialog-bg {
     background-color: rgba(0, 0, 0, 0.2);
@@ -106,6 +165,11 @@ main {
 
 
 /* Header */
+
+div[w3-include-html="/templates/header.html"] {
+  min-height: 10vh; /* Exakte Höhe des Headers  */
+  display: block;
+}
 
 header {
     background-color: var(--ochre-light6);

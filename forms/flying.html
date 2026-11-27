@@ -1,0 +1,832 @@
+<div class="service-form flying-form">
+
+    <section class=" form-section">
+
+        <h3>Flying Buffet</h3>
+
+        <fieldset class="weighting">
+            <legend>Häppchen pro Gast</legend>
+
+            <div class="weighting-options">
+                <label class="weighting-option">
+                    <input type="radio" name="haeppchen_pro_gast" value="8">
+                    <span>8</span>
+                </label>
+
+                <label class="weighting-option">
+                    <input type="radio" name="haeppchen_pro_gast" value="10">
+                    <span>10</span>
+                </label>
+
+                <label class="weighting-option">
+                    <input type="radio" name="haeppchen_pro_gast" value="12" checked>
+                    <span>12</span>
+                </label>
+
+                <label class="weighting-option">
+                    <input type="radio" name="haeppchen_pro_gast" value="15">
+                    <span>15</span>
+                </label>
+            </div>
+
+            <p class="weighting-info-text">
+                12 Häppchen entsprechen einem Menü pro Gast.
+            </p>
+            <p>Wählen Sie in der folgenden Liste aus, welche Speisen Ihren Gästen besonders häufig angeboten
+                werden sollen.</p>
+        </fieldset>
+
+    </section>
+
+    <section class=" form-section">
+        <div class="portion-count-results">
+            <div class="portion-count">
+                <p><strong>Gebuchte Gäste:</strong></p>
+                <p><output>100</output></p>
+            </div>
+            <div class="portion-count">
+                <p><strong>Häppchen pro Gast:</strong></p>
+                <p><output id="haeppchen-pro-gast">12</output></p>
+            </div>
+            <div class="portion-count">
+                <p><strong>Gesamtmenge:</strong></p>
+                <p><output id="gesamtmenge">1.200</output> Häppchen</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+
+        <!-- Vorspeisen -->
+
+        <article class="flying-article">
+            <div>
+                <h6>Beef Tatar vom österreichischen Rind mit Kapernmayonnaise, Wachtelei und geröstetem Bauernbrot</h6>
+
+                <p>
+                    <output id="beef-tatar-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[1][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[1][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[1][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[1][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[1][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Sulz vom Tafelspitz mit roten Zwiebeln, Kernöl und Radieschen</h6>
+
+                <p>
+                    <output id="sulz-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[2][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[2][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[2][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[2][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[2][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Matjesfilet mit Apfelrahm und roten Zwiebeln</h6>
+
+                <p>
+                    <output id="matjes-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[3][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[3][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[3][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[3][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[3][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Vitello tonnato mit Kapern, Rucola und Zitronen-Kräuteröl</h6>
+
+                <p>
+                    <output id="vitello-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[4][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[4][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[4][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[4][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[4][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+
+
+
+        <!-- Hauptspeisen -->
+
+
+
+
+
+        <article class="flying-article">
+            <div>
+                <h6>Wiener Schnitzel vom Kalb mit Erdäpfel-Vogerlsalat</h6>
+
+                <p>
+                    <output id="wiener-schnitzel-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[61][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[61][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[61][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[61][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[61][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Backhendl in Joghurt-Zitronen-Marinade mit Erdäpfel-Gurkensalat</h6>
+
+                <p>
+                    <output id="backhendl-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[62][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[62][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[62][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[62][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[62][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Kalbs-Cordon-bleu mit Beinschinken, Emmentaler und Trüffelcreme, dazu French Fries</h6>
+
+                <p>
+                    <output id="cordon-bleu-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[63][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[63][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[63][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[63][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[63][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Kalbsbutterschnitzel mit feiner Bratensauce und cremigem Erdäpfelpüree</h6>
+
+                <p>
+                    <output id="kalbsbutterschnitzel-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[65][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[65][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[65][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[65][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[65][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Gebackenes Sellerieschnitzel mit Zitronen-Kräuter-Panade und Erdäpfel-Vogerlsalat</h6>
+
+                <p>
+                    <output id="sellerieschnitzel-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[70][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[70][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[70][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[70][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[70][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Geschmorte Rindsbackerln mit Zweigeltjus und cremiger Polenta</h6>
+
+                <p>
+                    <output id="rindsbackerln-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[71][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[71][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[71][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[71][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[71][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Rumpsteak mit Pfefferrahmsauce und Rosmarinerdäpfeln</h6>
+
+                <p>
+                    <output id="rumpsteak-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[74][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[74][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[74][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[74][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[74][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Lammkarree mit Kräuterkruste und Rosmarinerdäpfeln</h6>
+
+                <p>
+                    <output id="lammkarree-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[75][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[75][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[75][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[75][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[75][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Gebratene Lachsforelle mit Kräutern und Erbsen-Radieschen-Gemüse</h6>
+
+                <p>
+                    <output id="lachsforelle-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[83][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[83][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[83][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[83][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[83][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Falafel mit Joghurt-Minz-Sauce und Bulgur-Granatapfel-Salat</h6>
+
+                <p>
+                    <output id="falafel-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[97][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[97][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[97][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[97][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[97][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Nachspeisen -->
+
+
+        <article class="flying-article">
+            <div>
+                <h6>Kaiserschmarrn mit Rum-Zwetschken</h6>
+
+                <p>
+                    <output id="kaiserschmarrn-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[131][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[131][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[131][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[131][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[131][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Mini-Wiener Cremeschnitte mit hausgemachter Vanillecreme</h6>
+
+                <p>
+                    <output id="cremeschnitte-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[134][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[134][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[134][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[134][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[134][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Hausgemachtes Marillenparfait mit Mandelkrokant</h6>
+
+                <p>
+                    <output id="marillenparfait-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[135][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[135][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[135][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[135][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[135][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Beeren-Pavlova mit Verjus, Vanille und Brombeere</h6>
+
+                <p>
+                    <output id="pavlova-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[144][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[144][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[144][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[144][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[144][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+        <article class="flying-article">
+            <div>
+                <h6>Schokoladendessert mit Himbeere, Zitrus und Krokant</h6>
+
+                <p>
+                    <output id="schokoladendessert-anteil">0</output>
+                    % der Gesamtmenge
+                </p>
+
+            </div>
+
+            <fieldset class="weighting">
+
+                <div class="weighting-options">
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[148][weighting]" value="1">
+                        <span class="weighting-text">Kostprobe</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[148][weighting]" value="2">
+                        <span class="weighting-text">Sparsam</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[148][weighting]" value="3">
+                        <span class="weighting-text">Ordentlich</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[148][weighting]" value="4">
+                        <span class="weighting-text">Großzügig</span>
+                    </label>
+                    <label class="weighting-option">
+                        <input type="radio" name="flying_speisen[148][weighting]" value="5" checked>
+                        <span class="weighting-text">Reichlich</span>
+                    </label>
+                </div>
+            </fieldset>
+        </article>
+
+
+    </section>
+
+</div>

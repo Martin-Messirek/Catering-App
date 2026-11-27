@@ -1,0 +1,417 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-24);
+}
+
+.form-section {
+    padding: 16px;
+    border: 1px solid var(--grey-4);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-3);
+    background-color: #fff;
+}
+
+.form-footer {
+    padding-bottom: 32px;
+}
+
+.gender-container, .insurance-container {
+    padding: 12px 0;
+    display: flex;
+    gap: var(--gap-16);
+}
+
+.form-section-unit  {
+    flex: 1;
+}
+
+.textarea-container {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 24px;
+}
+
+.form-buttons {
+    padding: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 20%;
+}
+
+/* Main: Detail-Styling aller Input-Elemente */
+
+.form-row { /* Formatierung für Inputfelder und Label */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--gap-16);
+    padding: 6px 0;
+}
+
+.text-input { /* Der Inputrahmen, Fokusrahmen und die Hintergrundfarbe aller Inputfelder werden entfernt*/
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'PT Sans Caption', serif;
+}
+
+.data-input {
+    cursor: pointer;
+}
+
+.input-field { /* Es wird den Inputfeldern eine neue Formatierung gegeben */
+    border-radius: var(--border-radius);
+    background: var(--grey-3);
+    padding: 6px 12px;
+    flex: 1;
+    caret-color: var(--grey-9);
+    box-shadow: var(--shadow-2);
+   
+}
+.input-field:hover {
+    background: var(--grey-4);
+    cursor: text;
+}
+
+.input-field:focus-within { /* Da der Fokusrahmen entfernt wurde, wird hier beim Fokussieren eine eigene Hintergrundfarbe gegeben */
+    background: var(--grey-5);
+}
+
+.input-label {
+    padding: 6px 0;
+    min-width: var(--label-width);
+}
+
+select option {
+    font-family: 'PT Sans Caption', sans-serif;
+    color: #999;
+}
+
+.service-type-info-container {
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.service-type-info {
+    margin: 0;
+}
+
+.journey-type-label {
+    min-width: var(--label-width);
+}
+
+textarea {
+    overflow-wrap: break-word; /* Textumbruch bei langen Wörtern */
+    resize: none; /* Entfernt die Ecklinien zum Vergrößern */
+    scrollbar-width: none; /* Entfernt den Scrollbalken für Firefox */
+    -ms-overflow-style: none; /* Entfernt den Scrollbalken für IE */
+    font-family: 'PT Sans Caption', serif;
+}
+
+textarea:focus {
+    overflow: scroll; /* Ermöglicht das Scrollen des Textes, aber ohne sichtbaren Scrollbalken */
+}
+
+.button { /* Allen Buttons wird eine Basis-Formatierung gegeben */
+    border: none;
+    outline: none;
+    /* padding: 12px 16px; */
+    color: var(--grey-1);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.5rem;
+    padding: 6px 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    box-shadow: var(--shadow-2);
+    transition: var(--transition);
+    display: inline-block;
+}
+
+/* Flying Service Speisenauswahl */
+
+.flying-article {
+    padding-block: 1rem;
+}
+
+.flying-article h6 {
+    font-weight: 600;
+}
+
+.weighting {
+    border: none;
+    padding: 0;
+}
+
+.weighting legend {
+    font-weight: 600;
+    font-size: 1rem;
+    padding-bottom: 0.3rem;
+}
+
+.weighting-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.weighting-option {
+    position: relative;
+    cursor: pointer;
+    flex: 1;
+}
+
+.weighting-option input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.weighting-option span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border: 1px solid #c8d0c8;
+    border-radius: 0.8rem;
+    background-color: #fff;
+    color: #333;
+    transition: background-color 0.2s, border-color 0.2s;
+    flex: 1;
+}
+
+.weighting-option span.weighting-text {
+    padding: 0.2rem;
+}
+
+.weighting-option span:hover {
+    border-color: #829982;
+}
+
+.weighting-option input:checked + span {
+    background-color: #DAE7DA;
+    border-color: #829982;
+    font-weight: 600;
+}
+
+.weighting-option input:focus-visible + span {
+    outline: 2px solid #526f52;
+    outline-offset: 3px;
+}
+
+.weighting-info-text {
+    padding-block: 1rem;
+}
+
+.weighting-text {
+    font-size: 0.9rem;
+}
+
+.portion-count-results {
+    padding-top: 2rem;
+}
+
+/* Buffet */
+
+.buffet-option {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-block: 1rem;
+}
+
+.buffet-option-label {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+
+    /* padding: 6px 0;
+    min-width: var(--label-width); */
+}
+
+.buffet-option-label span {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 0.5rem 2.75rem 0.5rem 1rem;
+    border: 1px solid #c8d0c8;
+    border-radius: 0.8rem;
+    background-color: #fff;
+    color: #333;
+    transition: background-color 0.2s, border-color 0.2s;
+    flex: 1;}
+
+.buffet-option-label input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.buffet-option-label span:hover {
+    border-color: #829982;
+    background-color: #DAE7DA;
+}
+
+.buffet-option-label input:checked + span {
+    background-color: #DAE7DA;
+    border-color: #829982;
+    /* font-weight: 600; */
+}
+
+/* Häkchen bei ausgewählter Speise */
+.buffet-option-label input:checked + span::after {
+    content: "✓";
+    position: absolute;
+    right: 1rem;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #526f52;
+}
+
+.buffet-option-label input:focus-visible + span {
+    outline: 2px solid #526f52;
+    outline-offset: 3px;
+}
+
+
+/* Buffet Anzahl und Stepper Buttons */
+
+.stepper input[type="number"] {
+    text-align: center;
+}
+
+/* Chrome, Safari, Edge */
+.stepper input[type="number"]::-webkit-inner-spin-button,
+.stepper input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+.stepper input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.buffet-anzahl {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5vw;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+
+}
+
+.stepper-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* width: 2.5rem;
+    height: 2.5rem; */
+
+    line-height: 1.5rem;
+    padding: 6px 12px;
+
+    border: 1px solid #829982;
+    border-radius: 0.5rem;
+
+    background-color: #DAE7DA;
+    color: #405840;
+
+    font-size: 1.25rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.stepper-btn:hover {
+    background-color: #c8d9c8;
+    border-color: #526f52;
+}
+
+.stepper-btn:active {
+    background-color: #b8cdb8;
+}
+
+.stepper-btn:focus-visible {
+    outline: 2px solid #526f52;
+    outline-offset: 2px;
+}
+
+/* Buffet, Flying Service und Tellerservice Zusammenfassung Portionenanzahl */
+
+.portion-count {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+/* Buttons */
+
+
+.continue-btn-container, .reset-btn-container, .submit-btn-container {
+
+}
+
+
+
+.reset-btn { /* Der Reset-Button bekommt eigene orangene Farbtöne */
+    background: var(--primary-orange);
+}
+
+.reset-btn:hover {
+    background: var(--medium-orange);
+    box-shadow: var(--shadow-3);
+    transform: scale(1.02);
+}
+
+.reset-btn:active {
+    background: var(--dark-orange);
+    color: #fff;
+    box-shadow: var(--shadow-1);
+    transform: scale(0.98);
+}
+
+.submit-btn, .continue-btn { /* Der Submit-Button bekommt eigene grüne Farbtöne */
+    background: var(--primary-green);
+}
+
+.submit-btn:hover, .continue-btn:hover {
+    background: var(--medium-green);
+    box-shadow: var(--shadow-3);
+    transform: scale(1.02);                  
+}
+
+.submit-btn:active, .continue-btn:active {
+    background: var(--dark-green);
+    color: #fff;
+    transform: scale(0.98);  
+}
+
+.stepper-btn:disabled, .continue-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: scale(1);
+}
+
+
+
+
+
