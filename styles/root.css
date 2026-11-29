@@ -6,7 +6,7 @@
 
     /* Farbpalette 1: */
 
-    --green: #DAE7DA;
+    --green: hsl(120, 21%, 88%);
     --sand: #DBCFB0;
     --sage: #BFC8AD;
     --petrol-gray: #718F94;
@@ -21,7 +21,8 @@
     --olive-yellow: #D0CE7C;
 
     --green-light1: #E6EFE6;
-    --green-light2: #F3F7F3;
+    --green-light2: hsl(120, 20%, 96%);
+    --green-light3: hsl(120, 20%, 99%);
     --green-dark1: #C1D7C1;
 
     --green-dark2: #A9C7A9;

@@ -21,9 +21,7 @@
 // const burgerMenuBars = document.getElementById("burger-menu-bars");
 // const burgerMenuXmark = document.getElementById("burger-menu-x-mark");
 
-const headerTop = document.querySelector('.top');
-
-headerTop.addEventListener("click", (event) => {
+document.body.addEventListener("click", (event) => {
 
     const burgerMenuButton = event.target.closest('#burger-menu-button');
 

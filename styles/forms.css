@@ -71,7 +71,7 @@ form {
    
 }
 .input-field:hover {
-    background: var(--ochre-light5);
+    background: var(--ochre-light2);
     cursor: text;
 }
 
