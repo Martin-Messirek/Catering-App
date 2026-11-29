@@ -19,10 +19,10 @@
 
 <body onload="includeHTML()">
 
-    <div w3-include-html="/templates/header.html"></div>
+    <div class="top" w3-include-html="/templates/header.html"></div>
 
-    <nav class="header-nav">
-        <!-- Beim Deployment /Catering-App entfernen oder durch den tatsächlichen Unterpfad ersetzen. -->
+
+    <nav class="header-nav header-nav-desktop">
         <ul>
             <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
             <li><a href="/html/buchen.html">Buchen</a></li>
@@ -31,18 +31,27 @@
         </ul>
     </nav>
 
-    <main class="content-width">
+    <nav class="header-nav header-nav-mobile ">
+        <ul>
+            <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
+            <li><a href="/html/buchen.html">Buchen</a></li>
+            <li><a href="/html/about.html">Über uns</a></li>
+            <li><a href="/html/kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main class="content-width about-page">
 
         <h1>Lichtental Catering – Tradition trifft moderne Küche</h1>
 
-        <p>
+        <p class="text-about">
             Lichtental Catering verbindet Wiener Gastlichkeit mit moderner Cateringplanung.
             Wir legen Wert auf sorgfältig zusammengestellte Rezepte, transparente
             Zutatenkosten und eine zuverlässige Planung – vom kleinen Empfang bis zur
             großen Veranstaltung.
         </p>
 
-        <p>
+        <p class="text-about">
             Unsere Wurzeln liegen in der traditionsreichen Wiener Gastwirtschaft.
             Diese Geschichte verbinden wir heute mit zeitgemäßen Arbeitsweisen und
             digitalen Lösungen, um klassische Gastlichkeit und moderne Anforderungen
@@ -51,7 +60,7 @@
 
         <h2>Die Geschichte hinter unserem Namen</h2>
 
-        <p>
+        <p class="text-about">
             Das Gebiet des heutigen Lichtentals war ursprünglich von der
             Donaulandschaft geprägt. Überliefert sind eine Wiese im
             Überschwemmungsgebiet und eine ehemalige Insel zwischen dem
@@ -59,12 +68,12 @@
             wurde früher unter anderem „Auf der Wiese“ oder „Talwiese“ genannt.
         </p>
 
-        <p>
+        <p class="text-about">
             Unser Kleeblatt-Logo erinnert an diese ursprüngliche
             Aulandschaft und die ehemalige Flussinsel.
         </p>
 
-        <a href="history.html">Unsere Familiengeschichte entdecken</a>
+        <a  class="link-about" href="history.html">Unsere Familiengeschichte entdecken</a>
 
     </main>
 

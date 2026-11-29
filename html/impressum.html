@@ -19,10 +19,18 @@
 
 <body onload="includeHTML()">
 
-    <div w3-include-html="/templates/header.html"></div>
+    <div class="top" w3-include-html="/templates/header.html"></div>
 
-    <nav class="header-nav">
-        <!-- Beim Deployment /Catering-App entfernen oder durch den tatsächlichen Unterpfad ersetzen. -->
+    <nav class="header-nav header-nav-desktop">
+        <ul>
+            <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
+            <li><a href="/html/buchen.html">Buchen</a></li>
+            <li><a href="/html/about.html">Über uns</a></li>
+            <li><a href="/html/kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <nav class="header-nav header-nav-mobile ">
         <ul>
             <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
             <li><a href="/html/buchen.html">Buchen</a></li>

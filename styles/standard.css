@@ -25,11 +25,11 @@ a {
 }
 
 a:hover {
-    color: var(--dark3);
+    color: var(--dark4);
 }
 
 a:active {
-    color: var(--dark4);
+    color: var(--dark5);
 }
 
 li {
@@ -167,17 +167,24 @@ main {
 /* Header */
 
 div[w3-include-html="/templates/header.html"] {
-  min-height: 10vh; /* Exakte Höhe des Headers  */
+  min-height: var(--header-height); /* Exakte Höhe des Headers  */
+  display: block;
+}
+
+div[w3-include-html="/templates/footer.html"] {
+  min-height: var(--footer-height); 
   display: block;
 }
 
 header {
     background-color: var(--ochre-light6);
+    position: relative;
+    z-index: 3;
     
 }
 
 .top-bar {
-    height: 10vh;
+    height: var(--header-height);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -188,46 +195,116 @@ header {
     aspect-ratio: 1;
 }
 
+
+.burger-menu-icons {
+    position: relative;
+    display: none;
+    z-index: 4;
+
+}
+
+.burger-menu-icons-box {
+    position: absolute;
+    right: 16px;
+    top: 0;
+    height: 54px;
+    width: 54px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.burger-menu-icons-box img {
+    /* position: absolute;
+    right: 16px;
+    top: 0; */
+    
+
+}
+
+.burger-menu-icons-box button {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.burger-menu-icons-box button img {
+    width: 46px;
+    transition: var(--transition-slow);
+
+
+}
+.burger-menu-icons-box button:hover img {
+    width: 52px;
+}
+
+/* .burger-menu-icons-box > div:last-child {
+    display: none;
+} */
+
+
+
+
 /* Nav */
 
-.header-nav {
+.header-nav-desktop {
     position: sticky;
     top: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     background-color: var(--ochre-light6);
-
-
 }
 
-.header-nav>ul {
+.header-nav-mobile {
+    display: none;
+}
+
+
+
+
+.header-nav-desktop > ul {
     display: flex;
     justify-content: center;
-
-
-
 }
 
-.header-nav>ul>li {
-    
 
-}
 
 
 
 .header-nav > ul a {
     display: block;
     padding: 12px 20px;
+    border-radius: var(--border-radius-xs);
+}
+
+.header-nav > ul a:hover {
+    background-color: var(--ochre-light4);
 }
 
 .header-nav > ul a, .login-register-links a {
     padding: 12px 20px;
-
 }
 
-.header-nav > ul a:hover, .login-register-links a:hover {
-    background-color: var(--ochre-light4);
+.login-register-links {
+    display: flex;
+    gap: 8px;
+}
+
+.login-register-links a {
+    border-radius: var(--border-radius-sm);
+}
+
+
+
+/* .header-nav-mobile {
+    display: none;
+} */
+
+.login-register-links a:hover {
+    background-color: var(--ochre-light5);
 }
 
 .login-register-links > a:first-child {
@@ -246,7 +323,7 @@ header {
 /* Footer */
 
 footer {
-    height: 200px;
+    height: var(--footer-height);
     background-color: var(--ochre-light6);
     display: flex;
     justify-content: center;

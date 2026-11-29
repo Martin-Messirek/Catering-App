@@ -53,12 +53,30 @@
 
 
 
-@media (max-width: 480px) {
-    .header-nav > ul {
-        display: block;
-    
 
-    }
+/* About */
 
 
+.about-page h1, .about-page h2 {
+    padding-bottom: 20px;
 }
+
+.text-about {
+    padding-bottom: 20px;
+}
+
+.link-about {
+    color: var(--ochre-dark2);
+}
+
+.link-about:hover {
+    color: var(--ochre-dark4);
+}
+
+
+
+
+
+
+
+

@@ -36,14 +36,15 @@
     --ochre-light3: #EBD2AD;
     --ochre-light4: #EFDBBD;
     --ochre-light5: #F3E4CE;
-    --ochre-light6: #F7EDDE;
-    --ochre-light7: #FBF6EF;
+    --ochre-light6: hsl(36, 61%, 92%);
+    --ochre-light6-rgba: rgba(247, 237, 222, 0.95);
+    --ochre-light7: hsl(35, 60%, 95%);
     --ochre-dark1: #CF943A;
 
     --ochre-dark2: #B57E2C;
     --ochre-dark3: #946724;
     --ochre-dark4: #73501C;
-    --dark1: hsl(235, 16%, 39%);
+    --dark1: #545673;
     --dark2: hsl(235, 16%, 29%);
     --dark3: hsl(235, 16%, 19%);
     --dark4: hsl(235, 16%, 9%);
@@ -68,9 +69,15 @@
     /* Weitere Variable, die im Projekt verwendet werden */
   
     --border-radius: 12px;
+    --border-radius-lg: 40px;
+    --border-radius-md: 12px;
+    --border-radius-sm: 8px;
+    --border-radius-xs: 4px;
+
     --max-width: 1200px;
     --max-md-width: 560px;
     --label-width: 128px;
+    --gap-8: 8px;
     --gap-16: 16px;
     --gap-24: 24px;
 
@@ -83,5 +90,8 @@
     --shadow-4: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 
     --transition: all 175ms ease-in-out;
-    --page-transition-duration: 175ms;
+    --transition-slow: all 325ms ease-in-out;
+
+    --header-height: 10vh;
+    --footer-height: 200px;
 }

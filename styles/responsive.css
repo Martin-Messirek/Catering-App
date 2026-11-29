@@ -1,4 +1,4 @@
-@media (min-width: 1200px) {
+@media (max-width: 1200px) {
     h1 { font-size: 2.5rem; }
     h2 { font-size: 2rem; }
     h3 { font-size: 1.75rem; }
@@ -13,6 +13,13 @@
     .responsive-content {
         width: 86vw;
     }
+
+    h1 { font-size: 2.1rem; }
+    h2 { font-size: 1.7rem; }
+    h3 { font-size: 1.45rem; }
+    h4 { font-size: 1.25rem; }
+    h5 { font-size: 1.15rem; }
+
 
     
 
@@ -32,10 +39,65 @@
 /* Responsive Design für sehr kleine Bildschirme */
 
 @media screen and (max-width: 576px) {
+
+    .header-nav-desktop {
+        display: none;
+    }
+
+    .header-nav-mobile {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* transform: translateY(-400px); */
+        /* position: sticky; */
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        z-index: 2;
+        
+
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transition: max-height 0.3s ease, visibility 0s linear 0.3s;
+    
+        background-color: var(--ochre-light6-rgba);
+    }
+
+    .header-nav-mobile.is-open {
+        max-height: 320px;
+        visibility: visible;
+        transition: max-height 0.3s ease, visibility 0s;
+    }
+
+    .header-nav-mobile > ul {
+        display: block;
+    }
+    
+    .header-nav-mobile > ul a {
+        text-align: center;
+        color: var(--dark2);
+    }
+
+    .top-bar {
+    /* height: 10vh; */
+    /* flex-direction: column; */
+    }
+
+    .burger-menu-icons {
+        display: block;
+    }
+    
+    .login-register-links a {
+    padding: 6px 8px;
+    }
+    
+
     
     .form-row { /* Label und Input werden auf kleinen Bildschirmen untereinander dargestellt */
         flex-direction: column;
-        gap: 0;
+        gap: var(--gap-8);       
         align-items: stretch;
     }
     
@@ -47,11 +109,39 @@
         align-items: center;
     }
 
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.6rem; }
+    h3 { font-size: 1.35rem; }
+    h4 { font-size: 1.2rem; }
+    h5 { font-size: 1.1rem; }
+
     
     
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 480px) {
+
+    .header-nav-mobile {
+        display: block;
+    }
+
+    .header-nav-mobile > ul {
+        width: 100%;
+    }
+    
+    .header-nav-mobile > ul a {
+        text-align: center;
+    }
 
     
+
+    
+}
+
+@media (max-width: 380px) {
+    .burger-menu-icons-box {
+        right: 2vw;
+    }
+
+
 }
