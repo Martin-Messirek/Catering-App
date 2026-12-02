@@ -6,7 +6,7 @@
 
     /* Farbpalette 1: */
 
-    --green: hsl(120, 21%, 88%);
+    --green: #dae7da;
     --sand: #DBCFB0;
     --sage: #BFC8AD;
     --petrol-gray: #718F94;
@@ -15,14 +15,14 @@
     /* Farbpalette 2: */
 
     --ochre: #dbad6a;
-    --blue-petrol: #628395;
+    --blue-petrol: hsl(201, 21%, 48%);
     --taupe: #96897B;
     --terracotta: #CF995F;
     --olive-yellow: #D0CE7C;
 
     --green-light1: #E6EFE6;
-    --green-light2: hsl(120, 20%, 96%);
-    --green-light3: hsl(120, 20%, 99%);
+    --green-light2: #f3f7f3;
+    --green-light3: #fcfdfc;
     --green-dark1: #C1D7C1;
 
     --green-dark2: #A9C7A9;
@@ -45,6 +45,9 @@
     --ochre-dark2: #B57E2C;
     --ochre-dark3: #946724;
     --ochre-dark4: #73501C;
+
+    --light: #F7F8F4; /* Powerpointfarbe */
+    --text: hsl(198, 21%, 19%); /* Powerpointfarbe */
     --dark1: #545673;
     --dark2: hsl(235, 16%, 29%);
     --dark3: hsl(235, 16%, 19%);
