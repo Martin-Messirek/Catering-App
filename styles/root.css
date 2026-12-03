@@ -6,23 +6,25 @@
 
     /* Farbpalette 1: */
 
-    --green: #dae7da;
+    --green: #dae7da; /* Powerpointfarbe Grün*/
     --sand: #DBCFB0;
-    --sage: #BFC8AD;
+    --sage: #BFC8AD; /* Powerpointfarbe Text 4 */
     --petrol-gray: #718F94;
     --slate: #545775;
 
     /* Farbpalette 2: */
 
-    --ochre: #dbad6a;
-    --blue-petrol: hsl(201, 21%, 48%);
+    --ochre: #dbad6a; /* Powerpointfarbe helles Braun */
+    --blue-petrol: #618294; /* Powerpointfarbe Text 3 */
     --taupe: #96897B;
-    --terracotta: #CF995F;
+    --terracotta: #CF995F; /* Powerpointfarbe Braun */
     --olive-yellow: #D0CE7C;
 
+    /* Farbabstufungen */
+
     --green-light1: #E6EFE6;
-    --green-light2: #f3f7f3;
-    --green-light3: #fcfdfc;
+    --green-light2: #f3f7f3; /* Powerpointfarbe helles Grün*/
+    --green-light3: hsl(120, 20%, 99%);
     --green-dark1: #C1D7C1;
 
     --green-dark2: #A9C7A9;
@@ -46,8 +48,8 @@
     --ochre-dark3: #946724;
     --ochre-dark4: #73501C;
 
-    --light: #F7F8F4; /* Powerpointfarbe */
-    --text: hsl(198, 21%, 19%); /* Powerpointfarbe */
+    --text: hsl(198, 21%, 19%); /* Powerpointfarbe Text 1*/
+    --text2: hsl(192, 39%, 25%); /* Powerpointfarbe Text 2*/
     --dark1: #545673;
     --dark2: hsl(235, 16%, 29%);
     --dark3: hsl(235, 16%, 19%);
