@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="UTF-8"><title>Kunde anlegen</title></head>
+<body>
+  <h1>Kunde anlegen</h1>
+  <form action="../actions/insert_kunde.php" method="post">
+    <label>Vorname*: <input type="text" name="vorname" required></label><br><br>
+    <label>Nachname*: <input type="text" name="nachname" required></label><br><br>
+    <label>Firma: <input type="text" name="firma"></label><br><br>
+    <label>E-Mail*: <input type="email" name="email" required></label><br><br>
+    <label>Telefon: <input type="tel" name="telefon"></label><br><br>
+    <label>Straße*: <input type="text" name="strasse" required></label><br><br>
+    <label>PLZ*: <input type="text" name="plz" required></label><br><br>
+    <label>Ort*: <input type="text" name="ort" required></label><br><br>
+    <button type="submit">Kunde speichern</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="UTF-8"><title>Bestellung anlegen</title></head>
+<body>
+  <h1>Bestellung anlegen</h1>
+  <form action="../actions/insert_bestellung.php" method="post">
+    <label>Kunden-ID*: <input type="number" min="1" name="kunde_id" required></label><br><br>
+    <label>Event-Datum*: <input type="datetime-local" name="event_datum" required></label><br><br>
+    <label>Lieferstraße*: <input type="text" name="liefer_strasse" required></label><br><br>
+    <label>Liefer-PLZ*: <input type="text" name="liefer_plz" required></label><br><br>
+    <label>Lieferort*: <input type="text" name="liefer_ort" required></label><br><br>
+    <label>Personenanzahl: <input type="number" min="1" name="personenanzahl"></label><br><br>
+    <label>Notizen: <textarea name="notizen"></textarea></label><br><br>
+
+    <h3>Optional: Gericht hinzufügen</h3>
+    <label>Gericht-ID: <input type="number" min="1" name="gericht_id"></label>
+    <label>Portionen: <input type="number" min="1" name="gericht_portionen" value="1"></label><br>
+    <label>Sonderwunsch: <input type="text" name="sonderwunsch"></label><br><br>
+
+    <h3>Optional: Zusatz-Komponente hinzufügen</h3>
+    <label>Komponenten-ID: <input type="number" min="1" name="komponente_id"></label>
+    <label>Menge: <input type="number" min="1" name="komponente_menge" value="1"></label><br><br>
+
+    <h3>Optional: Getränk hinzufügen</h3>
+    <label>Getränke-ID: <input type="number" min="1" name="getraenk_id"></label>
+    <label>Menge: <input type="number" min="1" name="getraenk_menge" value="1"></label><br><br>
+
+    <button type="submit">Bestellung speichern</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="UTF-8"><title>Komponente anlegen</title></head>
+<body>
+  <h1>Komponente anlegen</h1>
+  <form action="../actions/insert_komponente.php" method="post">
+    <label>Name*: <input type="text" name="name" required></label><br><br>
+    <label>Preis*: <input type="number" step="0.01" min="0" name="preis" value="0.00" required></label><br><br>
+    <label>Kategorie*:
+      <select name="kategorie">
+        <option value="vorspeise">Vorspeise</option>
+        <option value="suppe">Suppe</option>
+        <option value="hauptspeise">Hauptspeise</option>
+        <option value="nachspeise">Nachspeise</option>
+        <option value="beilage">Beilage</option>
+      </select>
+    </label><br><br>
+    <label>Temperatur*:
+      <select name="temperatur">
+        <option value="warm">Warm</option>
+        <option value="kalt">Kalt</option>
+      </select>
+    </label><br><br>
+    <label>Ausrichtung*:
+      <select name="ausrichtung">
+        <option value="fleisch">Fleisch</option>
+        <option value="fisch">Fisch</option>
+        <option value="vegetarisch">Vegetarisch</option>
+        <option value="vegan">Vegan</option>
+      </select>
+    </label><br><br>
+    <label>Einheit: <input type="text" name="einheit" value="Portion"></label><br><br>
+    <label>Beschreibung: <textarea name="beschreibung"></textarea></label><br><br>
+    <label><input type="checkbox" name="einzeln_bestellbar" value="1" checked> Einzeln bestellbar</label><br><br>
+    <button type="submit">Komponente speichern</button>
+  </form>
+</body>
+</html>

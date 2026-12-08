@@ -1,0 +1,16 @@
+[08-Dec-2026 15:14:22 Europe/Berlin] PHP Warning:  Undefined variable $user in /www/htdocs/w0200586/lichtental-catering.at/db.php on line 16
+[08-Dec-2026 15:14:22 Europe/Berlin] PHP Warning:  Undefined variable $pass in /www/htdocs/w0200586/lichtental-catering.at/db.php on line 16
+[08-Dec-2026 15:14:22 Europe/Berlin] DB INSERT Fehler (getraenke): SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)
+[08-Dec-2026 15:14:22 Europe/Berlin] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /www/htdocs/w0200586/lichtental-catering.at/db.php:16) in /www/htdocs/w0200586/lichtental-catering.at/actions/insert_getraenk.php on line 53
+[08-Dec-2026 15:16:22 Europe/Berlin] DB INSERT Fehler (getraenke): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'd049485e.getraenke' doesn't exist
+[08-Dec-2026 15:16:26 Europe/Berlin] DB INSERT Fehler (getraenke): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'd049485e.getraenke' doesn't exist
+[08-Dec-2026 15:18:29 Europe/Berlin] DB INSERT Fehler (getraenke): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'd049485e.getraenke' doesn't exist
+[08-Dec-2026 15:18:54 Europe/Berlin] DB INSERT Fehler (getraenke): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'd049485e.getraenke' doesn't exist
+[08-Dec-2026 15:25:01 Europe/Berlin] DB INSERT Fehler (gerichte): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'INSERT INTO'
+[08-Dec-2026 15:42:30 Europe/Berlin] DB INSERT Fehler (gerichte): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'name' in 'INSERT INTO'
+[08-Dec-2026 15:44:04 Europe/Berlin] PHP Warning:  Undefined variable $gerichtname in /www/htdocs/w0200586/lichtental-catering.at/actions/insert_gericht.php on line 18
+[08-Dec-2026 15:44:04 Europe/Berlin] PHP Warning:  Undefined variable $gerichtname in /www/htdocs/w0200586/lichtental-catering.at/actions/insert_gericht.php on line 18
+[08-Dec-2026 15:44:04 Europe/Berlin] DB INSERT Fehler (gerichte): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'preis_pro_portion' in 'INSERT INTO'
+[08-Dec-2026 15:44:04 Europe/Berlin] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at /www/htdocs/w0200586/lichtental-catering.at/actions/insert_gericht.php:18) in /www/htdocs/w0200586/lichtental-catering.at/actions/insert_gericht.php on line 58
+[08-Dec-2026 15:46:30 Europe/Berlin] DB INSERT Fehler (gerichte): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'preis_pro_portion' in 'INSERT INTO'
+[08-Dec-2026 15:46:33 Europe/Berlin] DB INSERT Fehler (gerichte): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'preis_pro_portion' in 'INSERT INTO'

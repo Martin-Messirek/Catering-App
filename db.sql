@@ -1,12 +1,28 @@
--- Catering-Einkaufs- und Rezept-App
--- Datenbankschema für MySQL / MariaDB
--- Lagerverwaltung und automatische Einkaufslisten sind noch nicht enthalten.
 
-CREATE DATABASE IF NOT EXISTS catering_app
+CREATE DATABASE IF NOT EXISTS d049485e
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
 
-USE catering_app;
+USE d049485e;
+
+CREATE TABLE IF NOT EXISTS getraenke (
+    getraenk_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(150) NOT NULL,
+    beschreibung TEXT NULL,
+    volumen_ml INT UNSIGNED NULL,
+    preis_pro_einheit DECIMAL(10,2) NOT NULL DEFAULT 0.00,
+    ist_alkoholisch TINYINT(1) NOT NULL DEFAULT 0,
+
+    CONSTRAINT chk_getraenke_volumen_ml
+        CHECK (volumen_ml IS NULL OR volumen_ml > 0),
+
+    CONSTRAINT chk_getraenke_preis_pro_einheit
+        CHECK (preis_pro_einheit >= 0),
+
+    CONSTRAINT chk_getraenke_ist_alkoholisch
+        CHECK (ist_alkoholisch IN (0, 1))
+); 
+
 
 
 -- 1. Einheiten

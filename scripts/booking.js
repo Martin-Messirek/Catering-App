@@ -5,9 +5,9 @@ const form = continueButton.closest("form");
 
 
 const serviceForms = {
-    "Flying Buffet": "../forms/flying.html",
-    "Buffet": "../forms/buffet.html",
-    "Tellerservice": "../forms/tellerservice.html"
+    "Flying Buffet": "../render-forms/flying.html",
+    "Buffet": "../render-forms/buffet.html",
+    "Tellerservice": "../render-forms/tellerservice.html"
 };
 
 const serviceDescriptions = {
