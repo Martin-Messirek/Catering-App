@@ -373,18 +373,18 @@ textarea:focus {
 
 
 .reset-btn { 
-    background: var(--sand);
+    background: var(--terracotta);
 }
 
 .reset-btn:hover {
-    background: var(--medium-orange);
+    background: var(--terracotta2);
     box-shadow: var(--shadow-3);
-    transform: scale(1.02);
+    /* transform: scale(1.02); */
+    color: var(--dark3);
 }
 
 .reset-btn:active {
-    background: var(--dark-orange);
-    color: #fff;
+    background: var(--terracotta3);
     box-shadow: var(--shadow-1);
     transform: scale(0.98);
 }

@@ -17,7 +17,7 @@
     --ochre: #dbad6a; /* Powerpointfarbe helles Braun */
     --blue-petrol: #618294; /* Powerpointfarbe Text 3 */
     --taupe: #96897B;
-    --terracotta: #CF995F; /* Powerpointfarbe Braun */
+    --terracotta: hsl(31, 54%, 59%); /* Powerpointfarbe Braun */
     --olive-yellow: #D0CE7C;
 
     /* Farbabstufungen */
@@ -47,6 +47,9 @@
     --ochre-dark2: #B57E2C;
     --ochre-dark3: #946724;
     --ochre-dark4: #73501C;
+
+    --terracotta2: hsl(31, 64%, 49%);
+    --terracotta3: hsl(31, 74%, 44%);
 
     --text: hsl(198, 21%, 19%); /* Powerpointfarbe Text 1*/
     --text2: hsl(192, 39%, 25%); /* Powerpointfarbe Text 2*/
