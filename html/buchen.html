@@ -60,122 +60,120 @@
             <div class="responsive-md-content">
 
 
-                <form action="test_empfang.php" method="POST" target="_blank">
+                <!-- <form action="test_empfang.php" method="POST" target="_blank"> -->
+                <form action="/html/test_empfang.php" method="POST" target="_blank"></form>
+                <section class="form-section">
+                    <h4>Veranstaltungsdaten</h4>
 
-                    <section class="form-section">
-                        <h4>Veranstaltungsdaten</h4>
-
-                        <div>
-                            <div class="form-row form-section-unit">
-                                <label class="input-label" for="date">Datum</label>
-                                <div class="input-field">
-                                    <input class="text-input data-input" type="date" id="date" name="date" required>
-                                </div>
-                            </div>
-
-                        </div>
-
+                    <div>
                         <div class="form-row form-section-unit">
-                            <label class="input-label" for="guest-number">Personenanzahl</label>
+                            <label class="input-label" for="date">Datum</label>
                             <div class="input-field">
-                                <input class="text-input" type="number" id="guest-number" name="guest-number"
-                                    placeholder="Personenanzahl eingeben" min="1" max="1200" required>
+                                <input class="text-input data-input" type="date" id="date" name="date" required>
                             </div>
                         </div>
 
-                        <div class="form-row form-section-unit">
-                            <label class="input-label" for="start-hour">Uhrzeit Beginn</label>
-                            <div class="input-field">
-                                <select class="text-input data-input" id="start-hour" name="start-hour" required>
-                                    <option value="" selected disabled>Stunde</option>
-                                    <option value="00">00</option>
-                                    <option value="01">01</option>
-                                    <option value="02">02</option>
-                                    <option value="03">03</option>
-                                    <option value="04">04</option>
-                                    <option value="05">05</option>
-                                    <option value="06">06</option>
-                                    <option value="07">07</option>
-                                    <option value="08">08</option>
-                                    <option value="09">09</option>
-                                    <option value="10">10</option>
-                                    <option value="11">11</option>
-                                    <option value="12">12</option>
-                                    <option value="13">13</option>
-                                    <option value="14">14</option>
-                                    <option value="15">15</option>
-                                    <option value="16">16</option>
-                                    <option value="17">17</option>
-                                    <option value="18">18</option>
-                                    <option value="19">19</option>
-                                    <option value="20">20</option>
-                                    <option value="21">21</option>
-                                    <option value="22">22</option>
-                                    <option value="23">23</option>
-                                </select>
-                            </div>
-                            <label for="start-minute"></label>
-                            <div class="input-field">
-                                <select class="text-input data-input" id="start-minute" name="start-minute" required>
-                                    <option value="" selected disabled>Minute</option>
-                                    <option value="00">00</option>
-                                    <option value="15">15</option>
-                                    <option value="30">30</option>
-                                    <option value="45">45</option>
+                    </div>
 
-                                </select>
-                            </div>
+                    <div class="form-row form-section-unit">
+                        <label class="input-label" for="guest-number">Personenanzahl</label>
+                        <div class="input-field">
+                            <input class="text-input" type="number" id="guest-number" name="guest-number"
+                                placeholder="Personenanzahl eingeben" min="1" max="1200" required>
                         </div>
+                    </div>
 
-                        <div class="form-row form-section-unit">
-                            <label class="input-label" for="service-type">Serviceart</label>
-                            <div class="input-field">
-                                <select class="text-input data-input" id="service-type" name="service-type" required>
-                                    <option value="" selected disabled>Serviceart wählen</option>
-                                    <option value="Flying Buffet">Flying Buffet</option>
-                                    <option value="Buffet">Buffet</option>
-                                    <option value="Tellerservice">Tellerservice</option>
-                                </select>
-                            </div>
+                    <div class="form-row form-section-unit">
+                        <label class="input-label" for="start-hour">Uhrzeit Beginn</label>
+                        <div class="input-field">
+                            <select class="text-input data-input" id="start-hour" name="start-hour" required>
+                                <option value="" selected disabled>Stunde</option>
+                                <option value="00">00</option>
+                                <option value="01">01</option>
+                                <option value="02">02</option>
+                                <option value="03">03</option>
+                                <option value="04">04</option>
+                                <option value="05">05</option>
+                                <option value="06">06</option>
+                                <option value="07">07</option>
+                                <option value="08">08</option>
+                                <option value="09">09</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22">22</option>
+                                <option value="23">23</option>
+                            </select>
                         </div>
-                        <div class="service-type-info-container">
-                            <p id="service-type-info" class="service-type-info">
-                                Klein angerichtete Speisen werden vom Servicepersonal
-                                auf Tabletts direkt an die Gäste gereicht.
-                            </p>
-                        </div>
+                        <label for="start-minute"></label>
+                        <div class="input-field">
+                            <select class="text-input data-input" id="start-minute" name="start-minute" required>
+                                <option value="" selected disabled>Minute</option>
+                                <option value="00">00</option>
+                                <option value="15">15</option>
+                                <option value="30">30</option>
+                                <option value="45">45</option>
 
-                        <!-- <p>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row form-section-unit">
+                        <label class="input-label" for="service-type">Serviceart</label>
+                        <div class="input-field">
+                            <select class="text-input data-input" id="service-type" name="service-type" required>
+                                <option value="" selected disabled>Serviceart wählen</option>
+                                <option value="Flying Buffet">Flying Buffet</option>
+                                <option value="Buffet">Buffet</option>
+                                <option value="Tellerservice">Tellerservice</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="service-type-info-container">
+                        <p id="service-type-info" class="service-type-info">
+                            Klein angerichtete Speisen werden vom Servicepersonal
+                            auf Tabletts direkt an die Gäste gereicht.
+                        </p>
+                    </div>
+
+                    <!-- <p>
                             Die Gäste wählen ihre Speisen selbst am Buffet aus.
                         </p>
                         <p>
                             Die Speisen werden individuell auf Tellern am Tisch serviert.
                         </p> -->
-                        <div class="form-row form-section-unit">
-                            <label for="location" class="input-label">Location</label>
-                            <div class="input-field">
-                                <input type="text" id="location" class="text-input" name="location"
-                                    value="Gasthaus Gruber" minlength="3" maxlength="50" placeholder="Gasthaus Gruber"
-                                    required>
-                            </div>
+                    <div class="form-row form-section-unit">
+                        <label for="location" class="input-label">Location</label>
+                        <div class="input-field">
+                            <input type="text" id="location" class="text-input" name="location" value="Gasthaus Gruber"
+                                minlength="3" maxlength="50" placeholder="Gasthaus Gruber" required>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <div class="continue-btn-container">
+                            <input id="continue-btn" class="button continue-btn" type="button" value="Weiter" disabled>
                         </div>
 
-                        <div class="form-buttons">
-                            <div class="continue-btn-container">
-                                <input id="continue-btn" class="button continue-btn" type="button" value="Weiter"
-                                    disabled>
-                            </div>
-
-                        </div>
+                    </div>
 
 
-                    </section>
+                </section>
 
 
 
-                    <div id="service-menu">
+                <div id="service-menu">
 
-                        <!-- Hier wird flying.html buffet.html oder tellerservice.html eingefügt
+                    <!-- Hier wird flying.html buffet.html oder tellerservice.html eingefügt
                         Vorspeisen
                         Suppen
                         Hauptspeisen
@@ -185,12 +183,12 @@
 
 
 
-                    </div>
+                </div>
 
 
 
 
-                    <!-- <section class="personal-data form-section">
+                <!-- <section class="personal-data form-section">
                         <h4>Persönliche Daten</h4>
                         <div class="gender-container">
                             <label for="gender">Herr</label>
@@ -234,23 +232,23 @@
 
 
 
-                    <section class="form-footer form-section">
-                        <div class="textarea-container">
-                            <label class="input-label" for="">Möchten Sie uns noch etwas mitteilen?</label>
-                            <div class="input-field">
-                                <textarea class="text-input" name="" id="" rows="7"
-                                    maxlength="600">Geben Sie hier Ihre Nachricht ein...</textarea>
-                            </div>
+                <section class="form-footer form-section">
+                    <div class="textarea-container">
+                        <label class="input-label" for="">Möchten Sie uns noch etwas mitteilen?</label>
+                        <div class="input-field">
+                            <textarea class="text-input" name="" id="" rows="7"
+                                maxlength="600">Geben Sie hier Ihre Nachricht ein...</textarea>
                         </div>
-                        <div class="form-buttons">
-                            <div class="reset-btn-container">
-                                <input class="button reset-btn" type="reset" value="Zurücksetzen">
-                            </div>
-                            <div class="submit-btn-container">
-                                <input class="button submit-btn" type="submit" value="Absenden">
-                            </div>
+                    </div>
+                    <div class="form-buttons">
+                        <div class="reset-btn-container">
+                            <input class="button reset-btn" type="reset" value="Zurücksetzen">
                         </div>
-                    </section>
+                        <div class="submit-btn-container">
+                            <input class="button submit-btn" type="submit" value="Absenden">
+                        </div>
+                    </div>
+                </section>
                 </form>
             </div>
         </div>
