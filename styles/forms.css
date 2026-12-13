@@ -375,14 +375,16 @@ textarea:focus {
 /* Login */
 .navbar-brand {
     background-color: var(--blue-petrol);
-    overflow: hidden;
+    /* overflow: hidden; */
     padding-block: 10px;
     display: flex;
     /* justify-content: space-between; */
-    justify-content: start;
+    /* justify-content: start; */
     align-items: center;
     color: white;
-    margin-inline: 0;
+    
+    
+   
 }
 
 .navbar-brand a {
@@ -394,9 +396,18 @@ textarea:focus {
 }
 
 .navbar-brand .brand {
+    
+    max-width: var(--max-width);
+    padding-inline: 1rem;
+    margin-inline: auto;
+    display: flex;
+    justify-content: start;
+    flex: 1;
     font-weight: bold;
     font-size: 1.2rem;
+     
 }
+
 
 /* Buttons */
 
