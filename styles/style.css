@@ -6,7 +6,7 @@
 /* Landing Page */
 
 .landing-page-main {
-    min-height: 80vh;
+    min-height: 100vh;
     padding-top: 10vh;
 }
 
@@ -73,9 +73,26 @@
     color: var(--ochre-dark4);
 }
 
+/* Speisenangebot */
 
+.angebot-speisen {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-24);
+    padding-bottom:var(--gap-36);
+    
+}
 
+.angebot-speisen h4 {
+    text-align: center; 
+    padding-top: 1vh;   
+    margin: 0;
+}
 
+.angebot-speisen p {
+    text-align: center;   
+    margin-bottom: var(--gap-16); 
+}
 
 
 

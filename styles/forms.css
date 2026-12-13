@@ -5,7 +5,8 @@ form {
 }
 
 .form-section {
-    padding: 16px;
+    padding: var(--gap-16);
+    padding-top: var(--gap-48);
     border: 1px solid var(--grey-4);
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-3);
@@ -130,6 +131,13 @@ textarea:focus {
     transition: var(--transition);
     display: inline-block;
 }
+
+
+.service-menu {
+    scroll-margin-top: calc(var(--nav-min-height) + var(--gap-24) - 12px);
+    /* padding-top: var(--nav-min-height); */
+}
+
 
 /* Flying Service Speisenauswahl */
 
@@ -362,6 +370,33 @@ textarea:focus {
 
 }
 
+
+
+/* Login */
+.navbar-brand {
+    background-color: var(--blue-petrol);
+    overflow: hidden;
+    padding-block: 10px;
+    display: flex;
+    /* justify-content: space-between; */
+    justify-content: start;
+    align-items: center;
+    color: white;
+    margin-inline: 0;
+}
+
+.navbar-brand a {
+    
+}
+
+.navbar-brand a:hover {
+    
+}
+
+.navbar-brand .brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
 
 /* Buttons */
 

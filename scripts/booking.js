@@ -60,6 +60,13 @@ continueButton.addEventListener("click", async () => {
         }
 
         serviceMenu.innerHTML = await response.text();
+        console.log("servicemenu");
+
+
+        serviceMenu.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
 
     } catch (error) {
         console.error(error);

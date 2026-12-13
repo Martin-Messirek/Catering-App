@@ -9,16 +9,17 @@
     --green: #dae7da; /* Powerpointfarbe Grün*/
     --sand: #DBCFB0;
     --sage: #BFC8AD; /* Powerpointfarbe Text 4 */
-    --petrol-gray: #718F94;
+    --petrol-gray: hsl(189, 14%, 51%);
     --slate: #545775;
 
     /* Farbpalette 2: */
 
     --ochre: #dbad6a; /* Powerpointfarbe helles Braun */
-    --blue-petrol: #618294; /* Powerpointfarbe Text 3 */
+    --blue-petrol: hsl(201, 21%, 48%); /* Powerpointfarbe Text 3 */
     --taupe: #96897B;
     --terracotta: hsl(31, 54%, 59%); /* Powerpointfarbe Braun */
     --olive-yellow: #D0CE7C;
+
 
     /* Farbabstufungen */
 
@@ -51,8 +52,9 @@
     --terracotta2: hsl(31, 64%, 49%);
     --terracotta3: hsl(31, 74%, 44%);
 
-    --text: hsl(198, 21%, 19%); /* Powerpointfarbe Text 1*/
-    --text2: hsl(192, 39%, 25%); /* Powerpointfarbe Text 2*/
+    --blue-petrol2: hsl(196, 28%, 34%); /* Powerpointfarbe dunkler Hintergrund*/
+    --blue-petrol3: hsl(192, 39%, 25%); /* Powerpointfarbe Text 2*/
+    --blue-petrol4: hsl(198, 21%, 19%); /* Powerpointfarbe Text 1*/
     --dark1: #545673;
     --dark2: hsl(235, 16%, 29%);
     --dark3: hsl(235, 16%, 19%);
@@ -89,6 +91,9 @@
     --gap-8: 8px;
     --gap-16: 16px;
     --gap-24: 24px;
+    --gap-36: 36px;
+    --gap-48: 48px;
+    --gap-80: 80px;
 
     /* Box Shadows in 4 Ausführungen*/
     /* https://tailwindcss.com/docs/box-shadow */
@@ -103,4 +108,5 @@
 
     --header-height: 10vh;
     --footer-height: 200px;
+    --nav-min-height: 45px;
 }

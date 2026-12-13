@@ -37,6 +37,10 @@
         font-weight: 600;
         font-size: 16px;
     }
+
+    .angebot-speisen h4 {
+        padding-top: 0;   
+}
 }
 
 /* Responsive Design für sehr kleine Bildschirme */

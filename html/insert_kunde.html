@@ -1,141 +1,140 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benutzer registrieren</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: Arial, sans-serif;
-        }
+    <title>Login</title>
+    <link rel="stylesheet" href="/styles/fonts/fonts.css">
+    <link rel="stylesheet" href="/styles/root.css">
+    <link rel="stylesheet" href="/styles/standard.css">
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/lists.css">
+    <link rel="stylesheet" href="/styles/forms.css">
+    <link rel="stylesheet" href="/styles/responsive.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+    <link rel="manifest" href="/assets/icons/site.webmanifest">
 
-        body {
-            background-color: #f4f6f9;
-        }
-
-        /* Navbar Style */
-        .navbar {
-            background-color: #2c3e50;
-            overflow: hidden;
-            padding: 10px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .navbar a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 15px;
-            display: inline-block;
-        }
-
-        .navbar a:hover {
-            background-color: #34495e;
-            border-radius: 4px;
-        }
-
-        .navbar .brand {
-            font-weight: bold;
-            font-size: 1.2rem;
-        }
-
-        /* Formular Container */
-        .container {
-            max-width: 600px;
-            margin: 40px auto;
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
-
-        h2 {
-            margin-bottom: 20px;
-            color: #333;
-        }
-
-        .form-group {
-            margin-bottom: 15px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-            color: #555;
-        }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            font-size: 14px;
-        }
-
-        .form-group textarea {
-            resize: vertical;
-            height: 100px;
-        }
-
-        .btn-submit {
-            background-color: #27ae60;
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            font-size: 16px;
-            border-radius: 4px;
-            cursor: pointer;
-            width: 100%;
-        }
-
-        .btn-submit:hover {
-            background-color: #219150;
-        }
-    </style>
 </head>
-<body>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="brand">Mein Portal</div>
+<body onload="includeHTML()">
+
+    <div class="top" w3-include-html="/templates/header.html"></div>
+
+    <div class="navbar-brand content-width">
+        <div class="brand ">Mein Portal</div>
         <div>
-            <a href="/index.html">Startseite</a>
-            <a href="/html/insert_kunde.html">Benutzer eintragen</a>
-            <a href="/index.html">Uebersicht</a>
+            <!-- <a href="/index.html">Startseite</a>
+            <a href="/html/login.html">Benutzer eintragen</a>
+            <a href="/index.html">Uebersicht</a> -->
         </div>
+    </div>
+    <nav class="header-nav header-nav-desktop">
+        <ul>
+            <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
+            <li><a href="/html/buchen.html">Buchen</a></li>
+            <li><a href="/html/about.html">Über uns</a></li>
+            <li><a href="/html/kontakt.html">Kontakt</a></li>
+        </ul>
     </nav>
 
-    <!-- Formular -->
-    <div class="container">
-        <h2>Neuer Kunde</h2>
-        
-        <form action="insert_form_kunde.php" method="POST">
-            
-            <div class="form-group">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            
-            <div class="form-group">
-                <label for="email">E-Mail:</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-                <label for="passwort">Passwort eingeben:</label>
-                <input type="password" id="passwort" name="passwort" required>
-            </div>
-           
+    <div class="burger-menu-icons">
+        <div class="burger-menu-icons-box">
+            <button id="burger-menu-button" type="button">
+                <img id="burger-menu-icon" src="/assets/fontawesome/bars-solid-full.svg" alt="">
+            </button>
 
-            <button type="submit" class="btn-submit">Daten speichern</button>
-
-        </form>
+        </div>
     </div>
 
+    <div class="mobile-nav-wrapper">
+        <nav class="header-nav header-nav-mobile ">
+
+            <ul>
+                <li><a href="/html/speisenangebot.html">Speisenangebot</a></li>
+                <li><a href="/html/buchen.html">Buchen</a></li>
+                <li><a href="/html/about.html">Über uns</a></li>
+                <li><a href="/html/kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+
+    <main class="content-width">
+        <h1>Registrierung</h1>
+        <div class="centered-container">
+
+            <div class="responsive-md-content">
+                <!-- ORIGINAL -->
+                <!-- <form action="/actions/insert_form_kunde.php" method="POST"> -->
+                <!--Testdatei  -->
+                <form action="/html/test_insert_form_kunde.php" method="POST">
+                    <section class="form-section">
+
+
+
+
+                        <div class="form-row form-section-unit">
+                            <label for="first-name" class="input-label">Vorname:</label>
+                            <div class="input-field">
+                                <input type="text" id="first-name" class="text-input" name="first-name" value=""
+                                    minlength="" maxlength="" placeholder="Vorname" required autofocus>
+                            </div>
+                        </div>
+                        <div class="form-row form-section-unit">
+                            <label class="input-label" for="last-name">Familienname: </label>
+                            <div class="input-field">
+                                <input type="text" id="last-name" class="text-input" name="last-name" value=""
+                                    minlength="" maxlength="" placeholder="Nachname" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row form-section-unit">
+                            <label class="input-label" for="login-email">E-Mail: </label>
+                            <div class="input-field">
+                                <input class="text-input" type="email" id="login-email" name="email" value=""
+                                    placeholder="Email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row form-section-unit">
+                            <label class="input-label" for="register-passwort">Passwort: </label>
+                            <div class="input-field">
+                                <input class="text-input" type="password" id="register-passwort"
+                                    name="register-passwort" value="" placeholder="Passwort" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row form-section-unit">
+                            <label class="input-label" for="repeat-passwort">Passwort wiederholen: </label>
+                            <div class="input-field">
+                                <input class="text-input" type="password" id="repeat-passwort" name="repeat-passwort"
+                                    value="" placeholder="Passwort wiederholen" required>
+                            </div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <div class="submit-btn-container">
+                                <input class="button submit-btn" type="submit" value="Registrieren">
+                            </div>
+                        </div>
+                    </section>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div w3-include-html="/templates/footer.html"></div>
+
+
+    <script src="/scripts/init.js"></script>
+    <script src="/scripts/script.js"></script>
+    <script src="/scripts/render.js"></script>
+    <script src="/scripts/login.js"></script>
+
 </body>
+
 </html>

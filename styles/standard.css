@@ -107,6 +107,14 @@ input, select, textarea, button {
     font-family: inherit;
 }
 
+.mt-24 {
+    margin-top: var(--gap-24);
+}
+
+.pt-24 {
+    padding-top: var(--gap-24);
+}
+
 
 
 
@@ -194,7 +202,8 @@ body {
 
 main {
     min-height: 80vh;
-    padding: 5vh 2vw;
+    padding: 5vh 2vw 20vh;
+
 }
 
 
@@ -312,6 +321,10 @@ header {
 
 
 
+
+.header-nav {
+    min-height: var(--nav-min-height);
+}
 
 .header-nav > ul a {
     display: block;
